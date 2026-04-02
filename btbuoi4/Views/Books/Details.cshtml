@@ -1,0 +1,22 @@
+﻿@model btbuoi4.Models.Book
+
+<div class="container mt-5">
+    <div class="row border p-4 bg-light shadow">
+        <div class="col-md-5 text-center">
+            <img src="~/images/@Model.Image" class="img-fluid rounded" style="max-height: 500px;" />
+        </div>
+        <div class="col-md-7">
+            <h2 class="text-danger">@Model.Title</h2>
+            <hr />
+            <p><strong>Tác giả:</strong> @Model.Author</p>
+            <p><strong>Thể loại:</strong> @Model.Category?.CategoryName</p>
+            <p><strong>Mô tả:</strong> @Model.Description</p>
+            <h4 class="text-primary font-weight-bold">Giá bán: @Model.Price.ToString("N0") VNĐ</h4>
+
+            <div class="mt-4">
+                <button class="btn btn-danger btn-lg mr-2">Mua ngay</button>
+                <a asp-action="Index" class="btn btn-secondary">Quay lại danh sách</a>
+            </div>
+        </div>
+    </div>
+</div>
